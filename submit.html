@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Submit a Label for Review — Northvale Labs</title>
+<meta name="description" content="Submit a dietary supplement label for compliance review. Upload the artwork and formula, choose your engagement, and get a fixed quote the same business day.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">NL</span>
+      <span class="brand-text">
+        <strong>Northvale Labs</strong>
+        <small>Supplement Label Review &amp; Approval</small>
+      </span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">Menu</button>
+    <nav class="nav" id="primaryNav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="process.html">Process</a>
+      <a href="submit.html" class="is-current">Submit a Label</a>
+      <a href="faq.html">FAQ</a>
+      <a href="submit.html" class="btn btn-sm">Start Review</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-head">
+    <div class="wrap">
+      <p class="eyebrow">Start here</p>
+      <h1>Submit a label for review</h1>
+      <p class="lede">Tell us what you are making and what you need reviewed. You
+        will get a named reviewer and a fixed quote the same business day.</p>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <div class="submit-grid">
+
+      <form class="form" id="labelForm" novalidate>
+        <fieldset>
+          <legend>1. Your details</legend>
+          <div class="field-row">
+            <p class="field">
+              <label for="name">Full name <span class="req">required</span></label>
+              <input type="text" id="name" name="name" autocomplete="name" required>
+              <span class="err" data-err-for="name"></span>
+            </p>
+            <p class="field">
+              <label for="company">Company <span class="req">required</span></label>
+              <input type="text" id="company" name="company" autocomplete="organization" required>
+              <span class="err" data-err-for="company"></span>
+            </p>
+          </div>
+          <div class="field-row">
+            <p class="field">
+              <label for="email">Work email <span class="req">required</span></label>
+              <input type="email" id="email" name="email" autocomplete="email" required>
+              <span class="err" data-err-for="email"></span>
+            </p>
+            <p class="field">
+              <label for="phone">Phone</label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel">
+            </p>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>2. The product</legend>
+          <div class="field-row">
+            <p class="field">
+              <label for="product">Product name <span class="req">required</span></label>
+              <input type="text" id="product" name="product" placeholder="Vital Greens" required>
+              <span class="err" data-err-for="product"></span>
+            </p>
+            <p class="field">
+              <label for="skus">Number of SKUs</label>
+              <input type="number" id="skus" name="skus" min="1" max="200" value="1">
+            </p>
+          </div>
+          <div class="field-row">
+            <p class="field">
+              <label for="form">Dosage form</label>
+              <select id="form" name="form">
+                <option value="">Select one</option>
+                <option>Capsule</option>
+                <option>Tablet</option>
+                <option>Softgel</option>
+                <option>Powder</option>
+                <option>Liquid</option>
+                <option>Gummy</option>
+                <option>Other</option>
+              </select>
+            </p>
+            <p class="field">
+              <label for="market">Target market <span class="req">required</span></label>
+              <select id="market" name="market" required>
+                <option value="">Select one</option>
+                <option>United States</option>
+                <option>Canada</option>
+                <option>United Kingdom</option>
+                <option>European Union</option>
+                <option>Australia / New Zealand</option>
+                <option>Multiple markets</option>
+              </select>
+              <span class="err" data-err-for="market"></span>
+            </p>
+          </div>
+          <p class="field">
+            <label for="serving">Declared serving size</label>
+            <input type="text" id="serving" name="serving" placeholder="2 capsules">
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>3. What you need</legend>
+          <div class="choice-grid">
+            <label class="choice">
+              <input type="checkbox" name="service" value="Full label compliance review">
+              <span>
+                <strong>Full label review</strong>
+                <small>$450 &middot; 3 business days</small>
+              </span>
+            </label>
+            <label class="choice">
+              <input type="checkbox" name="service" value="Supplement Facts panel build">
+              <span>
+                <strong>Supplement Facts build</strong>
+                <small>$300 &middot; 2 business days</small>
+              </span>
+            </label>
+            <label class="choice">
+              <input type="checkbox" name="service" value="Claim substantiation review">
+              <span>
+                <strong>Claim substantiation</strong>
+                <small>$600 &middot; 5 business days</small>
+              </span>
+            </label>
+            <label class="choice">
+              <input type="checkbox" name="service" value="Print artwork preflight">
+              <span>
+                <strong>Artwork preflight</strong>
+                <small>$150 &middot; 1 business day</small>
+              </span>
+            </label>
+          </div>
+          <span class="err" data-err-for="service"></span>
+
+          <div class="field-row">
+            <p class="field">
+              <label for="launch">Target print or launch date</label>
+              <input type="date" id="launch" name="launch">
+            </p>
+            <p class="field">
+              <label for="rush">Timing</label>
+              <select id="rush" name="rush">
+                <option>Standard turnaround</option>
+                <option>Rush &mdash; 24 hour review</option>
+              </select>
+            </p>
+          </div>
+
+          <p class="field">
+            <label for="notes">Claims you intend to make, and anything else we should know</label>
+            <textarea id="notes" name="notes" rows="5" placeholder="Supports immune health; 500 mg vitamin C per serving; sold on Amazon US."></textarea>
+          </p>
+
+          <p class="field">
+            <label for="files">Label artwork and formula</label>
+            <input type="file" id="files" name="files" multiple>
+            <span class="hint">Accepted here as a reference list only &mdash; sample site, no files are uploaded.</span>
+            <span class="err" data-err-for="files"></span>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>4. Send it</legend>
+          <label class="consent">
+            <input type="checkbox" id="consent" name="consent" required>
+            <span>I understand Northvale is a private review firm and that a
+              Northvale approval is not an FDA approval.</span>
+          </label>
+          <span class="err" data-err-for="consent"></span>
+
+          <button type="submit" class="btn btn-block btn-lg">Request review and quote</button>
+          <p class="form-note">No payment at submission. You approve the quote
+            before work starts.</p>
+        </fieldset>
+      </form>
+
+      <aside class="submit-side">
+        <div class="card">
+          <h3>What happens next</h3>
+          <ol class="mini-steps">
+            <li>We confirm receipt and assign a reviewer.</li>
+            <li>You get a fixed quote and a delivery date.</li>
+            <li>Work starts when you approve the quote.</li>
+            <li>Redline and memo arrive by the agreed date.</li>
+          </ol>
+        </div>
+        <div class="card">
+          <h3>Prefer email?</h3>
+          <p>Send the file set to
+            <a href="mailto:labels@northvalelabs.example">labels@northvalelabs.example</a>
+            with the product name in the subject line.</p>
+          <p>Or call <strong>(602) 555-0148</strong> during Arizona business hours.</p>
+        </div>
+        <div class="card card-quiet">
+          <h3>Sample site notice</h3>
+          <p>This is a demonstration website. The form validates and confirms in
+            the browser only &mdash; nothing is transmitted, stored or filed, and
+            the contact details are placeholders.</p>
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <section class="wrap section" id="confirmation" hidden>
+    <div class="confirm">
+      <h2>Submission received &mdash; reference <span id="refNumber">NL-0000</span></h2>
+      <p>Thank you, <span id="confirmName">there</span>. On a live site this is
+        where your submission would be lodged and a reviewer assigned; on this
+        demonstration site nothing has been sent.</p>
+      <div id="confirmSummary"></div>
+      <p><a href="index.html" class="btn btn-ghost">Back to home</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-brand">Northvale Labs</p>
+      <p>Regulatory label review and approval for dietary supplement
+        manufacturers, brand owners and contract packagers.</p>
+      <p class="footer-addr">
+        1420 W Industrial Row, Suite 300<br>
+        Phoenix, AZ 85009<br>
+        <a href="mailto:labels@northvalelabs.example">labels@northvalelabs.example</a><br>
+        (602) 555-0148
+      </p>
+    </div>
+    <div>
+      <p class="footer-head">Services</p>
+      <ul>
+        <li><a href="services.html">Label review</a></li>
+        <li><a href="services.html">Supplement Facts builds</a></li>
+        <li><a href="services.html">Claim substantiation</a></li>
+        <li><a href="services.html">Artwork preflight</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-head">Company</p>
+      <ul>
+        <li><a href="process.html">Our process</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="submit.html">Submit a label</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-head">Start a review</p>
+      <p>Most labels are quoted the same day.</p>
+      <a href="submit.html" class="btn btn-sm">Submit a label</a>
+    </div>
+  </div>
+  <div class="wrap footer-base">
+    <p>&copy; <span id="year">2026</span> Northvale Labs. All rights reserved.</p>
+    <p class="disclaimer">
+      Northvale Labs is a private regulatory consulting firm. We are not the U.S.
+      Food and Drug Administration and we do not issue government approvals. A
+      Northvale review is an independent compliance assessment of a label against
+      published requirements. Statements on supplement labels have not been
+      evaluated by the FDA and are not intended to diagnose, treat, cure or
+      prevent any disease. Sample names, addresses and figures on this site are
+      illustrative.
+    </p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
